@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/Rohitdev-12/DSA/tree/master/0001-two-sum) |
 | [0027-remove-element](https://github.com/Rohitdev-12/DSA/tree/master/0027-remove-element) |
+| [0169-majority-element](https://github.com/Rohitdev-12/DSA/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Rohitdev-12/DSA/tree/master/0217-contains-duplicate) |
 | [1480-running-sum-of-1d-array](https://github.com/Rohitdev-12/DSA/tree/master/1480-running-sum-of-1d-array) |
 | [1672-richest-customer-wealth](https://github.com/Rohitdev-12/DSA/tree/master/1672-richest-customer-wealth) |
@@ -49,9 +50,23 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Rohitdev-12/DSA/tree/master/0001-two-sum) |
+| [0169-majority-element](https://github.com/Rohitdev-12/DSA/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Rohitdev-12/DSA/tree/master/0217-contains-duplicate) |
 ## Sorting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/Rohitdev-12/DSA/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Rohitdev-12/DSA/tree/master/0217-contains-duplicate) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Rohitdev-12/DSA/tree/master/0169-majority-element) |
+## Counting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Rohitdev-12/DSA/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Rohitdev-12/DSA/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
