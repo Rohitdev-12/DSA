@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0027-remove-element](https://github.com/Rohitdev-12/DSA/tree/master/0027-remove-element) |
 | [0169-majority-element](https://github.com/Rohitdev-12/DSA/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Rohitdev-12/DSA/tree/master/0217-contains-duplicate) |
+| [0239-sliding-window-maximum](https://github.com/Rohitdev-12/DSA/tree/master/0239-sliding-window-maximum) |
 | [1480-running-sum-of-1d-array](https://github.com/Rohitdev-12/DSA/tree/master/1480-running-sum-of-1d-array) |
 | [1672-richest-customer-wealth](https://github.com/Rohitdev-12/DSA/tree/master/1672-richest-customer-wealth) |
 ## Prefix Sum
@@ -78,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Queue
 |  |
 | ------- |
+| [0239-sliding-window-maximum](https://github.com/Rohitdev-12/DSA/tree/master/0239-sliding-window-maximum) |
 | [0387-first-unique-character-in-a-string](https://github.com/Rohitdev-12/DSA/tree/master/0387-first-unique-character-in-a-string) |
 ## Dynamic Programming
 |  |
@@ -91,4 +93,17 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0076-minimum-window-substring](https://github.com/Rohitdev-12/DSA/tree/master/0076-minimum-window-substring) |
+| [0239-sliding-window-maximum](https://github.com/Rohitdev-12/DSA/tree/master/0239-sliding-window-maximum) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/Rohitdev-12/DSA/tree/master/0239-sliding-window-maximum) |
+## Monotonic Queue
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/Rohitdev-12/DSA/tree/master/0239-sliding-window-maximum) |
+## Range Minimum/Maximum Query
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/Rohitdev-12/DSA/tree/master/0239-sliding-window-maximum) |
 <!---LeetCode Topics End-->
